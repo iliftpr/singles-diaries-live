@@ -1,0 +1,5 @@
+{
+  "name": "Singles Diaries Live",
+  "description": "A real-time interactive game for singles events. Hosts broadcast questions, players answer live, and AI suggests matches based on vibes.",
+  "requestFramePermissions": []
+}
